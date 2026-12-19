@@ -63,6 +63,14 @@ function getAdminModules(): array
             'icon' => '🚶',
             'internal' => false,
         ],
+        [
+            'key' => 'lombavideografi',
+            'label' => 'Lomba Videografi 2027',
+            'desc' => 'Pendaftar tim, bukti transfer, verifikasi',
+            'url' => url('adminlombavideografi/'),
+            'icon' => '🎬',
+            'internal' => false,
+        ],
     ];
 }
 
@@ -75,6 +83,7 @@ function getAdminHubStats(): array
         'pengkinian' => 0,
         'distribusi' => 0,
         'jalansehat' => 0,
+        'lombavideografi' => 0,
     ];
 
     try {
@@ -100,6 +109,9 @@ function getAdminHubStats(): array
         }
         if ($pdo->query("SHOW TABLES LIKE 'jalan_sehat_pendaftaran'")->fetch()) {
             $stats['jalansehat'] = (int) $pdo->query('SELECT COUNT(*) FROM jalan_sehat_pendaftaran')->fetchColumn();
+        }
+        if ($pdo->query("SHOW TABLES LIKE 'lomba_videografi_pendaftaran'")->fetch()) {
+            $stats['lombavideografi'] = (int) $pdo->query('SELECT COUNT(*) FROM lomba_videografi_pendaftaran')->fetchColumn();
         }
     } catch (Throwable) {
     }

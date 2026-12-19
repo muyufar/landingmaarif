@@ -36,6 +36,17 @@ require_once dirname(__DIR__) . '/includes/functions.php';
     </div>
 
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <a href="<?= url('lombavideografi') ?>"
+         class="group relative bg-white rounded-2xl shadow-lg border border-green-100 p-8 hover:shadow-xl hover:border-green-300 transition">
+        <span class="absolute top-4 right-4 bg-amber-400 text-amber-950 text-xs font-bold px-2.5 py-1 rounded-full">BARU</span>
+        <div class="text-4xl mb-4">🎬</div>
+        <h3 class="text-xl font-bold text-green-800 group-hover:text-green-700 mb-2">Lomba Videografi Pelajar &amp; Santri 2027</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          PC IPNU-IPPNU Kab. Magelang. Tema: Lawan Bullying dan Kenakalan Remaja. Untuk tim MTs/SMP, SMA/SMK/MA, dan Pondok Pesantren.
+        </p>
+        <span class="inline-block mt-5 text-green-700 font-semibold text-sm">Daftar Sekarang →</span>
+      </a>
+
       <a href="<?= url('jalansehat') ?>"
          class="group relative bg-white rounded-2xl shadow-lg border border-green-100 p-8 hover:shadow-xl hover:border-green-300 transition">
         <span class="absolute top-4 right-4 bg-amber-400 text-amber-950 text-xs font-bold px-2.5 py-1 rounded-full">BARU</span>

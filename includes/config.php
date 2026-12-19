@@ -40,6 +40,17 @@ define('DISTRIBUSI_LKPD_TITLE', 'TRACKING DISTRIBUSI BUKU LKPD MI MA\'ARIF NU MA
 define('JALAN_SEHAT_TITLE', 'PENDAFTARAN JALAN SEHAT HARI SANTRI NASIONAL 2026');
 define('JALAN_SEHAT_SUBTITLE', 'Dalam rangka memperingati Hari Santri Nasional Tahun 2026 — PCNU Kabupaten Magelang');
 
+define('LOMBA_VG_TITLE', 'PENDAFTARAN LOMBA VIDEOGRAFI PELAJAR DAN SANTRI 2027');
+define('LOMBA_VG_TEMA', 'Kreativitas Pelajar, Suara Perubahan: Lawan Bullying dan Kenakalan Remaja');
+define('LOMBA_VG_PENYELENGGARA', 'PC IPNU-IPPNU Kabupaten Magelang bersama LP Ma\'arif NU Kabupaten Magelang');
+define('LOMBA_VG_BIAYA', 50000);
+/** Batas akhir pendaftaran (setelah ini form ditutup otomatis). */
+define('LOMBA_VG_BATAS_PENDAFTARAN', '2027-01-10 23:59:59');
+/** Info rekening transfer. Kosongkan = tampilkan "hubungi panitia". */
+define('LOMBA_VG_REKENING', '');
+/** Nomor WA panitia (format 62...). Kosongkan jika belum ada. */
+define('LOMBA_VG_WA_PANITIA', '');
+
 /** WA API (opsional). Kosongkan/false = gunakan link wa.me */
 if (!defined('WA_API_ENABLED')) {
     define('WA_API_ENABLED', false);

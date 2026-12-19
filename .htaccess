@@ -24,4 +24,6 @@ RewriteRule ^jalansehat/tanda-terima/?$ jalansehat/tanda-terima.php [L,QSA]
 RewriteRule ^jalansehat/monitor/?$ jalansehat/monitor.php [L,QSA]
 RewriteRule ^jalansehat/?$ jalansehat/index.php [L,QSA]
 RewriteRule ^adminjalansehat/?$ adminjalansehat/index.php [L,QSA]
+RewriteRule ^lombavideografi/?$ lombavideografi/index.php [L,QSA]
+RewriteRule ^adminlombavideografi/?$ adminlombavideografi/index.php [L,QSA]
 </IfModule>

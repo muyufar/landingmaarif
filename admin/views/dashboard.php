@@ -30,6 +30,10 @@ declare(strict_types=1);
     <p class="text-xs text-gray-500">Pendaftar Jalan Sehat</p>
     <p class="text-3xl font-bold text-green-800 mt-1"><?= (int) ($stats['jalansehat'] ?? 0) ?></p>
   </div>
+  <div class="bg-white rounded-2xl shadow border border-green-100 p-5">
+    <p class="text-xs text-gray-500">Tim Lomba Videografi</p>
+    <p class="text-3xl font-bold text-green-800 mt-1"><?= (int) ($stats['lombavideografi'] ?? 0) ?></p>
+  </div>
 </div>
 
 <div class="mb-8">
