@@ -9,3 +9,6 @@ db_check.php
 Thumbs.db
 .idea/
 .vscode/
+
+# Upload bukti transfer lomba videografi (data peserta)
+data/lomba_videografi/
